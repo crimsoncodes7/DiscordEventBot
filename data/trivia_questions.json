@@ -1,0 +1,22 @@
+[
+  {"q": "What is the capital of France?", "a": ["paris"]},
+  {"q": "Which planet is known as the Red Planet?", "a": ["mars"]},
+  {"q": "How many continents are there?", "a": ["7", "seven"]},
+  {"q": "What gas do plants absorb from the atmosphere?", "a": ["co2", "carbon dioxide"]},
+  {"q": "Who wrote Romeo and Juliet?", "a": ["shakespeare", "william shakespeare"]},
+  {"q": "What is the largest ocean on Earth?", "a": ["pacific", "pacific ocean"]},
+  {"q": "What is the chemical symbol for gold?", "a": ["au"]},
+  {"q": "How many sides does a hexagon have?", "a": ["6", "six"]},
+  {"q": "In what year did World War II end?", "a": ["1945"]},
+  {"q": "What is the square root of 144?", "a": ["12", "twelve"]},
+  {"q": "Which language has the most native speakers?", "a": ["mandarin", "chinese", "mandarin chinese"]},
+  {"q": "What is the smallest prime number?", "a": ["2", "two"]},
+  {"q": "Who painted the Mona Lisa?", "a": ["da vinci", "leonardo da vinci", "leonardo"]},
+  {"q": "What is the hardest natural substance?", "a": ["diamond"]},
+  {"q": "What is the currency of Japan?", "a": ["yen", "japanese yen"]},
+  {"q": "How many bones are in the adult human body?", "a": ["206"]},
+  {"q": "What is the tallest mountain in the world?", "a": ["everest", "mount everest"]},
+  {"q": "Which element has the symbol O?", "a": ["oxygen"]},
+  {"q": "Who developed the theory of relativity?", "a": ["einstein", "albert einstein"]},
+  {"q": "What is the fastest land animal?", "a": ["cheetah"]}
+]
